@@ -81,3 +81,13 @@ The backend requires the following environment variable:
 ### 1️⃣ Clone the repository
 ```bash
 git clone https://github.com/your-username/your-repo-name.git
+
+Frontend Setup:
+cd client/LMS_Frontend
+npm install
+npm run dev
+
+Backend Setup:
+cd api
+npm install
+npm run dev
